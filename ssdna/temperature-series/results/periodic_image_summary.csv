@@ -1,0 +1,7 @@
+sequence,temperature_C,audited_frames,minimum_nonzero_image_A,fraction_below_12A,fraction_below_4p5A
+dA40,15,50,29.185395,0,0
+dA40,20,50,30.428187,0,0
+dA40,25,50,17.406039,0,0
+dT40,15,50,19.811822,0,0
+dT40,20,50,125.52744,0,0
+dT40,25,50,30.596567,0,0

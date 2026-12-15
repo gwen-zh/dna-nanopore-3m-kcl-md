@@ -17,6 +17,7 @@ unrestrained production with a 2 fs timestep.
 | poly(dA)40 | [scripts](ssdna/polyda40-3m-kcl/scripts/README.md) · [results](ssdna/polyda40-3m-kcl/results/README.md) | [45.01–50.00 ns comparison data](ssdna/comparison/results/README.md) |
 | poly(dT)40 | [scripts](ssdna/polydt40-3m-kcl/scripts/README.md) · [results](ssdna/polydt40-3m-kcl/results/README.md) | [full 50 ns time course](ssdna/polydt40-3m-kcl/results/README.md) |
 | dA40 versus dT40 | [analysis script](ssdna/comparison/scripts/README.md) | [figures, CSV data and representative PDBs](ssdna/comparison/results/README.md) |
+| 15/20/25 °C series | [analysis script](ssdna/temperature-series/scripts/README.md) | [temperature trends, CSV data and representative PDBs](ssdna/temperature-series/results/README.md) |
 
 ### Matched late-window comparison
 
@@ -40,6 +41,15 @@ compaction, stacking, syn occupancy and outward orientation instead of treating
 any one metric as a complete definition of base flipping.
 
 ![Representative late-window structures](ssdna/comparison/results/07_representative_structures.png)
+
+### Temperature-dependent conformations
+
+The [15/20/25 °C comparison](ssdna/temperature-series/results/README.md) uses
+matched 45.01–50.00 ns windows. Global chain size changes non-monotonically,
+while the stronger adjacent-base stacking of dA40 and predominantly unstacked
+dT40 ensemble persist across all three temperatures.
+
+![Temperature response](ssdna/temperature-series/results/01_temperature_response.png)
 
 ## Nanopore workflows
 

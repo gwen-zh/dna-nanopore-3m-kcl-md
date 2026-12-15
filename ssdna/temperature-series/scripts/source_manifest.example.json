@@ -1,0 +1,52 @@
+{
+  "conditions": [
+    {
+      "label": "dA40_15C",
+      "sequence": "dA40",
+      "temperature_C": 15,
+      "psf": "path/to/dA40/system.psf",
+      "dcd": "path/to/dA40/15C/production_20_to_50ns.dcd",
+      "start": 2500
+    },
+    {
+      "label": "dA40_20C",
+      "sequence": "dA40",
+      "temperature_C": 20,
+      "psf": "path/to/dA40/system.psf",
+      "dcd": "path/to/dA40/20C/production_20_to_50ns.dcd",
+      "start": 2500
+    },
+    {
+      "label": "dA40_25C",
+      "sequence": "dA40",
+      "temperature_C": 25,
+      "psf": "path/to/dA40/system.psf",
+      "dcd": "path/to/dA40/25C/production_20_to_50ns.dcd",
+      "start": 2500
+    },
+    {
+      "label": "dT40_15C",
+      "sequence": "dT40",
+      "temperature_C": 15,
+      "psf": "path/to/dT40/15C/system.psf",
+      "dcd": "path/to/dT40/15C/production_20_to_50ns.dcd",
+      "start": 2500
+    },
+    {
+      "label": "dT40_20C",
+      "sequence": "dT40",
+      "temperature_C": 20,
+      "psf": "path/to/dT40/20C/system.psf",
+      "dcd": "path/to/dT40/20C/production_35_to_50ns.dcd",
+      "start": 1000
+    },
+    {
+      "label": "dT40_25C",
+      "sequence": "dT40",
+      "temperature_C": 25,
+      "psf": "path/to/dT40/25C/system.psf",
+      "dcd": "path/to/dT40/25C/production_20_to_50ns.dcd",
+      "start": 2500
+    }
+  ]
+}

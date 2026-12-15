@@ -1,0 +1,189 @@
+{
+  "method": "PSF-bond reconstruction; matched 45.01-50.00 ns windows; 500 frames per condition",
+  "conditions": {
+    "dA40_15C": {
+      "sequence": "poly(dA)40",
+      "label": "dA40_15C",
+      "psf": "dA40_15C_system.psf",
+      "dcd": "dA40_15C_production.dcd",
+      "total_DCD_frames": 3000,
+      "analyzed_frames": 500,
+      "selected_frame_range_zero_based": [
+        2500,
+        2999
+      ],
+      "source_time_range_ns": [
+        45.01,
+        50.0
+      ],
+      "analyzed_window_ns": 5.0,
+      "maximum_DNA_bond_A": 1.6975448690673949,
+      "representative_frame_zero_based": 2709,
+      "representative_source_time_ns": 47.1
+    },
+    "dA40_20C": {
+      "sequence": "poly(dA)40",
+      "label": "dA40_20C",
+      "psf": "dA40_20C_system.psf",
+      "dcd": "dA40_20C_production.dcd",
+      "total_DCD_frames": 3000,
+      "analyzed_frames": 500,
+      "selected_frame_range_zero_based": [
+        2500,
+        2999
+      ],
+      "source_time_range_ns": [
+        45.01,
+        50.0
+      ],
+      "analyzed_window_ns": 5.0,
+      "maximum_DNA_bond_A": 1.7071882718810618,
+      "representative_frame_zero_based": 2737,
+      "representative_source_time_ns": 47.379999999999995
+    },
+    "dA40_25C": {
+      "sequence": "poly(dA)40",
+      "label": "dA40_25C",
+      "psf": "dA40_25C_system.psf",
+      "dcd": "dA40_25C_production.dcd",
+      "total_DCD_frames": 3000,
+      "analyzed_frames": 500,
+      "selected_frame_range_zero_based": [
+        2500,
+        2999
+      ],
+      "source_time_range_ns": [
+        45.01,
+        50.0
+      ],
+      "analyzed_window_ns": 5.0,
+      "maximum_DNA_bond_A": 1.7012982414456557,
+      "representative_frame_zero_based": 2822,
+      "representative_source_time_ns": 48.23
+    },
+    "dT40_15C": {
+      "sequence": "poly(dT)40",
+      "label": "dT40_15C",
+      "psf": "dT40_15C_system.psf",
+      "dcd": "dT40_15C_production.dcd",
+      "total_DCD_frames": 3000,
+      "analyzed_frames": 500,
+      "selected_frame_range_zero_based": [
+        2500,
+        2999
+      ],
+      "source_time_range_ns": [
+        45.01,
+        50.0
+      ],
+      "analyzed_window_ns": 5.0,
+      "maximum_DNA_bond_A": 1.7171004190779,
+      "representative_frame_zero_based": 2967,
+      "representative_source_time_ns": 49.68
+    },
+    "dT40_20C": {
+      "sequence": "poly(dT)40",
+      "label": "dT40_20C",
+      "psf": "dT40_20C_system.psf",
+      "dcd": "dT40_20C_production.dcd",
+      "total_DCD_frames": 1500,
+      "analyzed_frames": 500,
+      "selected_frame_range_zero_based": [
+        1000,
+        1499
+      ],
+      "source_time_range_ns": [
+        45.01,
+        50.0
+      ],
+      "analyzed_window_ns": 5.0,
+      "maximum_DNA_bond_A": 1.7019431551116466,
+      "representative_frame_zero_based": 1270,
+      "representative_source_time_ns": 47.71
+    },
+    "dT40_25C": {
+      "sequence": "poly(dT)40",
+      "label": "dT40_25C",
+      "psf": "dT40_25C_system.psf",
+      "dcd": "dT40_25C_production.dcd",
+      "total_DCD_frames": 3000,
+      "analyzed_frames": 500,
+      "selected_frame_range_zero_based": [
+        2500,
+        2999
+      ],
+      "source_time_range_ns": [
+        45.01,
+        50.0
+      ],
+      "analyzed_window_ns": 5.0,
+      "maximum_DNA_bond_A": 1.7048002320428761,
+      "representative_frame_zero_based": 2730,
+      "representative_source_time_ns": 47.309999999999995
+    }
+  },
+  "periodic_image_audit": [
+    {
+      "sequence": "dA40",
+      "temperature_C": 15,
+      "audited_frames": 50,
+      "minimum_nonzero_image_A": 29.185395411641615,
+      "fraction_below_12A": 0.0,
+      "fraction_below_4p5A": 0.0
+    },
+    {
+      "sequence": "dA40",
+      "temperature_C": 20,
+      "audited_frames": 50,
+      "minimum_nonzero_image_A": 30.42818662057847,
+      "fraction_below_12A": 0.0,
+      "fraction_below_4p5A": 0.0
+    },
+    {
+      "sequence": "dA40",
+      "temperature_C": 25,
+      "audited_frames": 50,
+      "minimum_nonzero_image_A": 17.40603925885707,
+      "fraction_below_12A": 0.0,
+      "fraction_below_4p5A": 0.0
+    },
+    {
+      "sequence": "dT40",
+      "temperature_C": 15,
+      "audited_frames": 50,
+      "minimum_nonzero_image_A": 19.81182185488454,
+      "fraction_below_12A": 0.0,
+      "fraction_below_4p5A": 0.0
+    },
+    {
+      "sequence": "dT40",
+      "temperature_C": 20,
+      "audited_frames": 50,
+      "minimum_nonzero_image_A": 125.52743742627706,
+      "fraction_below_12A": 0.0,
+      "fraction_below_4p5A": 0.0
+    },
+    {
+      "sequence": "dT40",
+      "temperature_C": 25,
+      "audited_frames": 50,
+      "minimum_nonzero_image_A": 30.596566826969703,
+      "fraction_below_12A": 0.0,
+      "fraction_below_4p5A": 0.0
+    }
+  ],
+  "input_sha256": {
+    "dA40_15C_psf": "612d66d80624ed53b6daf81e12cdbe69348477512eec6d76b5a10c45ee21ee52",
+    "dA40_15C_dcd": "e17cec0f99a0bcd6a5f7a0cff92115322031c90c0e9818fd27aaef6690970eeb",
+    "dA40_20C_psf": "612d66d80624ed53b6daf81e12cdbe69348477512eec6d76b5a10c45ee21ee52",
+    "dA40_20C_dcd": "060826292d638fb814527537f7a95c765f5fef990be7d1f52b13efe7c78ea90f",
+    "dA40_25C_psf": "612d66d80624ed53b6daf81e12cdbe69348477512eec6d76b5a10c45ee21ee52",
+    "dA40_25C_dcd": "558c68467c47f301cbbd6f36745b8cfa61e1ba68621ade362f44c62488ef7887",
+    "dT40_15C_psf": "ee74367559d20f2b4093b7943cef07116694804ebd93b37066268b6ccd107798",
+    "dT40_15C_dcd": "11700fed9f0519d78cfbd257722700a67b6877ca8b54fb4a9e94bbfd7596c925",
+    "dT40_20C_psf": "a0d6451fda52af6c23f9b5072ec1f34eb605b041ee902ea627c43e166f1a6c90",
+    "dT40_20C_dcd": "7541bdb9940936af99f6e81ec049682a8ff38a28a7223e3e5b07a61564e33a54",
+    "dT40_25C_psf": "ee74367559d20f2b4093b7943cef07116694804ebd93b37066268b6ccd107798",
+    "dT40_25C_dcd": "7ee9633c09a688efbbc201fdaac8e5a7319cd668cf4fa81a16617153cf746cc3"
+  }
+}
